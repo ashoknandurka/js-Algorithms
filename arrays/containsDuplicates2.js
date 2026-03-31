@@ -1,6 +1,6 @@
 function removeDuplicates(arr) {
   const result = arr.filter((value, index) => {
-    return arr.indexOf(value) === index;
+    return arr.indexOf(value) === index; // first occurence of value
   });
   return result;
 }

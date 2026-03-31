@@ -4,7 +4,7 @@
 
 // search in rotated sorted Array
 
-function searchSortedArr(arr, target) {
+function searchRotatedSortedArr(arr, target) {
   let left = 0;
   let right = arr.length - 1;
 
@@ -33,7 +33,7 @@ function searchSortedArr(arr, target) {
   return -1;
 }
 let arr = [4, 5, 6, 7, 0, 1, 2];
-console.log(searchSortedArr(arr, 0));
+console.log(searchRotatedSortedArr(arr, 0));
 
 // Time: O(log n)
 // Space: O(1)

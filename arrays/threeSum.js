@@ -28,3 +28,6 @@ function ThreeSum(arr) {
 
 const arr = [-1, 0, 1, 2, -1, -4];
 console.log(ThreeSum(arr));
+
+// time complexity : o(n2)
+// space complexity : o(n2)

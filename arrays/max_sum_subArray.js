@@ -2,7 +2,7 @@
 
 function maxSumSubArray(arr) {
   let maxSumByHear = arr[0];
-  let maxSoFar = arr[0];
+  let maxSumSoFar = arr[0];
 
   let tempStart = 0;
   let start = 0;
@@ -16,8 +16,8 @@ function maxSumSubArray(arr) {
       maxSumByHear += arr[i];
     }
 
-    if (maxSoFar < maxSumByHear) {
-      maxSoFar = maxSumByHear;
+    if (maxSumSoFar < maxSumByHear) {
+      maxSumSoFar = maxSumByHear;
       start = tempStart;
       end = i;
     }

@@ -1,3 +1,7 @@
+//Quick Sort follows the Divide and Conquer approach.
+
+//It works by dividing an array into smaller subarrays based on a selected element called the Pivot.
+
 function quickSort(arr) {
   if (arr.length < 2) {
     return arr;

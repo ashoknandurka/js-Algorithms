@@ -1,11 +1,11 @@
 function kadensAlgorithm(arr) {
-  let maxEndingHere = arr[0];
-  let maxSoFar = arr[0];
+  let maxSumByHear = arr[0];
+  let maxSumSoFar = arr[0];
   for (let i = 1; i < arr.length; i++) {
-    maxEndingHere = Math.max(arr[i], maxEndingHere + arr[i]);
-    maxSoFar = Math.max(maxEndingHere, maxSoFar);
+    maxSumByHear = Math.max(arr[i], maxSumByHear + arr[i]);
+    maxSumSoFar = Math.max(maxSumByHear, maxSumSoFar);
   }
-  return maxSoFar;
+  return maxSumSoFar;
 }
 
 const arr = [-2, -3, 4, -1, -2, 1, 5, -3];

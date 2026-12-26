@@ -1,0 +1,83 @@
+1.Arrray and Hashing
+Two sum
+Contains duplicate
+valid Anagram
+Group Anagram
+Top K Frequent element
+Product Except Self
+Valid Sudoku
+Longest consecutive Seq
+Majority element
+SubArray sum equals K
+Intersection of Two Arrays
+Running sum
+Find Pivot Index
+Isomorphic string
+Word Pattern
+
+2.Two pointers
+Valid Palindrome
+Two sum II - input Array is sorted
+3sum
+4Sum
+Container with Most Water
+Traping rain Water
+Remove duplicate from sorted array
+Move zeros
+Reverse string
+Squares of a sorted Array
+
+3. Sliding Window
+Best time to buy and sell a stock
+Longest unique Substring
+Longest Repeating character Replacement
+Permutation in string
+Minimum window Substring
+sliding window maximum
+Minimum size SubArray sum
+find all Anagrams in  string
+Max consecutive ones III
+fruit into Baskets
+
+4. stacks and Queues
+Valid Parentheses
+Min Stacks
+evaluate Reverse polish notation
+Daily temperature
+car fleet
+Largest rectangle in Histogram
+Impliment Queue using stacks
+Impliment stack using Queues
+Next greater element I
+next greater element II
+decode string
+Asteroid collision
+
+5.Linked List
+Reverse Linkedlist
+merge two sorted lists
+Linkedlist cycle
+Linkedlist cycle II
+reorder list
+remove nth node from end of list
+Add two numbers
+copy list with random pointer
+Palindrome Linkedlist
+Intersection of two Linkedlist
+sort list
+merge K sorted lists
+
+6.Binary Search
+Binary Search
+search insert position
+search in rotated sorted array
+find Minimum in rotated sorted array
+search a 2d matrix
+koko eating bananas
+capacity to ship packages within D days
+time base key value store
+median of two sorted arrays
+find peak element
+first & last position
+sqrt(x)
+

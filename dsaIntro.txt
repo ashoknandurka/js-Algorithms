@@ -59,6 +59,14 @@
    ->Sets are dynamically sized. You dont have to decleare the size of a set before creating it
    ->Sets do not maintains insertion order
    ->Sets are iterables. They can be used with a for of loop.
+   example
+   const numbers = [1, 2, 3, 2, 4, 3, 5];
+
+   const uniqueNumbers = [...new Set(numbers)]; // new Set(numbers) = Set(4) {1, 2, 3, 4, 5}
+   
+   console.log(uniqueNumbers);
+
+   // Output: [1, 2, 3, 4, 5]
    
    ===Set vs Arrays ===
    ->Arrays can contain duplicate values whereas Sets cannot
